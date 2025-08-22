@@ -1,0 +1,111 @@
+html,
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  height: 100%;
+  /* Tinggi penuh layar */
+  margin: 0;
+  /* Hilangkan margin default */
+  display: flex;
+  /* Gunakan flexbox */
+  flex-direction: column;
+  /* Susun elemen secara vertikal */
+  background: url("../img/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+  background: #C6E7FF;
+  display: flex;
+  justify-content: center;
+  margin-top: 0px;
+}
+
+.container {
+  background: #C6E7FF;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 0 10px #C7D9DD;
+  margin: auto;
+  /* Otomatis center */
+}
+
+form input,
+form button {
+  padding: 10px;
+  margin: 5px 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  background: #ffffff;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+#todo-input,
+#date-input {
+  height: 40px;
+  /* Tinggi sama */
+  padding: 0 10px;
+  /* Padding dalam */
+  font-size: 14px;
+  /* Ukuran font seragam */
+  border: 1px solid #ccc;
+  /* Border abu muda */
+  border-radius: 5px;
+  /* Sudut melengkung */
+}
+
+/* Supaya tombol Add sejajar dengan input */
+form button {
+  height: 40px;
+  /* Sama tinggi dengan input */
+  padding: 0 20px;
+  /* Spasi dalam */
+  font-size: 14px;
+  border: none;
+  background: #007BFF;
+  /* Biru */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #8EACCD;
+  /* Biru lebih gelap saat hover */
+}
+
+footer {
+  background: #f4f4f4;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+  margin-top: auto;
+}
+
+
+footer p {
+  margin: 10px 0;
+}
+
+footer a {
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
